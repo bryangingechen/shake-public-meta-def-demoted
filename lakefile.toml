@@ -1,0 +1,14 @@
+name = "shakebug"
+defaultTargets = ["Main", "MainCI"]
+
+[[lean_lib]]
+name = "Dep"
+
+[[lean_lib]]
+name = "Mid"
+
+[[lean_lib]]
+name = "Main"
+
+[[lean_lib]]
+name = "MainCI"
